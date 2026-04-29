@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind Workshop1</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-zern: #c8d8e1;
+      }
+
+      @utility flex-center {
+        /* display: flex;
+        justify-content: center;
+        align-items: center; */
+        @apply flex justify-center items-center;
+      }
+
+      @layer base {
+        h1 {
+          /* @apply text-red-700 */
+          /* color: red; */
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-zern">
+    <div
+      class="flex justify-between p-0 rounded-xl bg-white mt-6 mr-4 ml-4 mb-5 shadow-xl"
+    >
+      <div class="flex justify-between">
+        <h1
+          class="font-bold text-blue-500 bg-sky-100 border-none w-[50px] h-[50px] m-[20px] rounded-xl flex justify-center items-center"
+        >
+          TW
+        </h1>
+        <main class="flex flex-col justify-center items-start gap-0.5">
+          <h1 class="font-extrabold text-sm">Tailwind Basics</h1>
+          <p class="font-light text-sm text-gray-500">
+            เริ่มจากชิ้นเล็กก่อนประกอบหน้าใหญ่
+          </p>
+        </main>
+      </div>
+      <div
+        class="flex justify-center items-center gap-4 text-gray-700 font-medium text-sm"
+      >
+        <h1>Docs</h1>
+        <h1>Examples</h1>
+        <h1>Workshop</h1>
+      </div>
+      <div>
+        <button
+          class="font-extrabold text-[18px] text-white bg-black border-none w-[100px] h-[50px] m-[20px] rounded-[20px] flex justify-center items-center hover:bg-blue-300 focus:ring-2 focus:outline-none focus:ring-sky-600 focus:bg-blue-300"
+        >
+          เริ่มฝึก
+        </button>
+      </div>
+    </div>
+    <br />
+    <div>
+      <div
+        class="flex flex-col bg-white p-0 rounded-xl mx-auto max-w-sm overflow-hidden shadow-xl"
+      >
+        <div
+          class="aspect-video bg-gradient-to-br from-zern to-sky-700 rounded-t-xl"
+        ></div>
+        <main class="p-5">
+          <h1
+            class="pt-4 pb-4 text-[12px] font-semibold uppercase tracking-[0.2em] text-sky-600"
+          >
+            Basic Workshop
+          </h1>
+          <strong class="font-bold text-[18px]">Build UI with Tailwind</strong>
+          <p class="text-sm text-gray-500 font-extralight">
+            ฝึกประกอบชิ้นส่วนพื้นฐานให้คล่องก่อนเข้าสู่ workshop ที่มี layout
+            ใหญ่ขึ้น
+          </p>
+          <footer class="flex justify-between items-center mt-[20px]">
+            <span
+              class="flex justify-center text-center border-1 font-extralight text-xs rounded-xl bg-gray-100 border-none px-3 py-1"
+              >Tailwind v4</span
+            >
+            <button
+              class="font-semibold text-sm text-white bg-black rounded-xl px-4 py-2"
+            >
+              ดูตัวอย่าง
+            </button>
+          </footer>
+        </main>
+      </div>
+    </div>
+    <br />
+    <div
+      class="mx-auto max-w-sm bg-black text-white flex flex-col min-h-[560px] rounded-3xl p-4 shadow-xl"
+    >
+      <div class="flex items-center">
+        <h1
+          class="flex justify-center items-center border-1 size-11 rounded-2xl bg-sky-500 border-none font-bold text-sm"
+        >
+          TW
+        </h1>
+        <div class="flex flex-col gap-0 px-4 py-3">
+          <p class="text-sm font-semibold">Tailwind Track</p>
+          <p class="text-xs text-gray-400">Basic Workshop</p>
+        </div>
+      </div>
+      <nav class="flex flex-col gap-2 mt-6">
+        <a
+          href="#"
+          class="rounded-2xl bg-white px-4 py-3 text-sm font-semibold text-slate-950"
+          >Dashboard</a
+        >
+        <a href="#" class="rounded-2xl px-4 py-3 text-sm text-slate-300"
+          >Header Patterns</a
+        >
+        <a href="#" class="rounded-2xl px-4 py-3 text-sm text-slate-300"
+          >Card Library</a
+        >
+        <a href="#" class="rounded-2xl px-4 py-3 text-sm text-slate-300"
+          >Sidebar Layout</a
+        >
+        <a href="#" class="rounded-2xl px-4 py-3 text-sm text-slate-300"
+          >Footer Blocks</a
+        >
+      </nav>
+      <footer class="mt-auto rounded-2xl bg-white/5 p-4">
+        <p
+          class="text-xs font-semibold uppercase tracking-[0.2em] text-sky-300"
+        >
+          Tip
+        </p>
+        <p class="mt-2 text-sm leading-6 text-slate-300">
+          เรียง class ตามลำดับ: layout → spacing → color → state
+          จะอ่านโค้ดง่ายขึ้นมาก
+        </p>
+      </footer>
+    </div>
+    <br />
+    <div class="px-6 py-10 bg-black">
+      <div
+        class="flex mx-auto max-w-6xl gap-8 border-t border-white/10 pt-8 md:flex-row md:justify-between"
+      >
+        <div class="text-white max-w-sm pt-3">
+          <h1 class="text-lg font-bold text-white">
+            Array-a Tailwind Workshop
+          </h1>
+          <p class="mt-3 text-sm leading-6 text-slate-400">
+            ฝึกจากชิ้น UI พื้นฐานให้คล่องก่อนขยับไป workshop ที่มี layout
+            ซับซ้อนขึ้น
+          </p>
+        </div>
+        <div class="flex md:justify-between gap-8 text-sm text-slate-400">
+          <nav class="mt-3 flex flex-col gap-2 hover:text-white">
+            <a href="#" class="font-semibold text-white">Workshop</a>
+            <a href="#">Header</a>
+            <a href="#">Card</a>
+            <a href="#">Sidebar</a>
+          </nav>
+          <nav class="mt-3 flex flex-col gap-2 text-sm hover:text-white">
+            <a href="#" class="font-semibold text-white">Resources</a>
+            <a href="#">Tailwind Basics</a>
+            <a href="#">Component Patterns</a>
+            <a href="#">Responsive Notes</a>
+          </nav>
+          <nav class="mt-3 flex flex-col gap-2 text-sm hover:text-white">
+            <a href="#" class="font-semibold text-white">Support</a>
+            <a href="#">Header</a>
+            <a href="#">Card</a>
+            <a href="#">Sidebar</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
